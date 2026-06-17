@@ -47,7 +47,7 @@ function CodeRainBackground() {
 const SOCIAL_LINKS = [
   {
     icon: <FaEnvelope size={20} />,
-    href: 'mailto:prem@example.com',
+    href: 'mailto:premsinghsingh12198@gmail.com',
     label: 'Email',
   },
   {
