@@ -26,7 +26,7 @@ export function revealOnScroll(selector, options = {}) {
     scrollTrigger: {
       trigger: selector,
       start,
-      toggleActions: 'play none none none',
+      toggleActions: 'play none none reverse',
     },
   });
 }
@@ -55,7 +55,7 @@ export function staggerReveal(parentSelector, childSelector, options = {}) {
     scrollTrigger: {
       trigger: parentSelector,
       start,
-      toggleActions: 'play none none none',
+      toggleActions: 'play none none reverse',
     },
   });
 }
@@ -82,7 +82,7 @@ export function slideIn(selector, direction = 'left', options = {}) {
     scrollTrigger: {
       trigger: selector,
       start,
-      toggleActions: 'play none none none',
+      toggleActions: 'play none none reverse',
     },
   });
 }

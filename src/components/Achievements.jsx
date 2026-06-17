@@ -66,7 +66,7 @@ export default function Achievements() {
         scrollTrigger: {
           trigger: card,
           start: 'top 88%',
-          toggleActions: 'play none none none',
+          toggleActions: 'play none none reverse',
         },
       });
       tweens.push(tween);
