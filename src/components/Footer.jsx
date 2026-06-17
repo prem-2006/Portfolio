@@ -1,4 +1,5 @@
 import { FaLinkedinIn, FaXTwitter, FaGithub, FaHeart } from 'react-icons/fa6';
+import { SiLeetcode, SiCodechef } from 'react-icons/si';
 
 export default function Footer() {
   return (
@@ -39,6 +40,24 @@ export default function Footer() {
             aria-label="X / Twitter"
           >
             <FaXTwitter size={18} />
+          </a>
+          <a
+            href="https://leetcode.com/u/Prem-2006/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-500 hover:text-[#FFA116] transition-colors duration-300"
+            aria-label="LeetCode"
+          >
+            <SiLeetcode size={18} />
+          </a>
+          <a
+            href="https://www.codechef.com/users/premp25"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-500 hover:text-[#5B4638] transition-colors duration-300"
+            aria-label="CodeChef"
+          >
+            <SiCodechef size={18} />
           </a>
         </div>
       </div>
