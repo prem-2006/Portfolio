@@ -1,4 +1,4 @@
-import { FaLinkedinIn, FaXTwitter, FaGithub, FaHeart } from 'react-icons/fa6';
+import { FaLinkedinIn, FaXTwitter, FaGithub } from 'react-icons/fa6';
 import { SiLeetcode, SiCodechef } from 'react-icons/si';
 
 export default function Footer() {
@@ -9,8 +9,8 @@ export default function Footer() {
           © {new Date().getFullYear()} Prem Singh. All rights reserved.
         </p>
 
-        <p className="text-gray-600 text-sm flex items-center gap-1">
-          Built with <FaHeart className="text-accent" size={12} /> using React & Three.js
+        <p className="text-gray-600 text-sm font-mono italic">
+          Jalwa Hai Hamara
         </p>
 
         <div className="flex items-center gap-4">
