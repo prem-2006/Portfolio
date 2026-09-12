@@ -6,8 +6,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: true, // Listen on all local IPs
+    allowedHosts: true,
   },
   preview: {
     host: true,
+    allowedHosts: true,
   }
 })
